@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grant Evans — Industrial Engineering, Purdue University</title>
+<meta name="description" content="Grant Evans — Industrial Engineering at Purdue. Discrete-event digital twins, rotordynamics FEA, applied machine learning, and autonomous systems.">
+<meta name="author" content="Grant Evans">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="canonical" href="__SITE_URL__/">
+
+<!-- Link preview (LinkedIn, Slack, iMessage, email, ATS portals) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Grant Evans">
+<meta property="og:title" content="Grant Evans — Industrial Engineering, Purdue University">
+<meta property="og:description" content="Discrete-event digital twins at Williams International, turbojet rotordynamics FEA at Purdue's Rocket Propulsion Lab, and applied ML. Interactive 3D models and real model output.">
+<meta property="og:url" content="__SITE_URL__/">
+<meta property="og:image" content="__SITE_URL__/assets/images/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Grant Evans — Industrial Engineering, Purdue University. 4.0 major GPA, 7,000+ machine-hours freed, 1,000+ labor-hours/yr saved.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grant Evans — Industrial Engineering, Purdue University">
+<meta name="twitter:description" content="Digital twins, rotordynamics FEA, and applied machine learning. Interactive 3D models and real model output.">
+<meta name="twitter:image" content="__SITE_URL__/assets/images/og-card.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23111111%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22%23CFB53B%22 font-family=%22Georgia,serif%22>GE</text></svg>">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a href="#work" class="skip-link">Skip to work</a>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Nav -->
+<header class="site-header" id="siteHeader">
+  <nav class="nav container">
+    <a href="#top" class="nav-brand">Grant&nbsp;Evans</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#work" data-nav>Work</a></li>
+      <li><a href="#experience" data-nav>Experience</a></li>
+      <li><a href="#education" data-nav>Education</a></li>
+      <li><a href="#abroad" data-nav>Abroad</a></li>
+      <li><a href="#skills" data-nav>Skills</a></li>
+      <li><a href="#contact" data-nav>Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <a class="btn btn-ghost" href="assets/Grant_Evans_Resume.docx" download>Résumé</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <canvas id="particles"></canvas>
+    </div>
+    <div class="container hero-inner">
+      <p class="eyebrow reveal">Industrial Engineering · Purdue University · Class of 2028</p>
+      <h1 class="hero-title reveal">Grant Evans</h1>
+      <p class="hero-role reveal" id="typedRole"></p>
+      <p class="hero-blurb reveal">
+        I model systems that are too expensive to test for real — automated machining
+        cells, turbojet shaft assemblies, equity markets, autonomous aircraft — and
+        optimize them before anyone touches hardware. This summer that meant
+        discrete-event digital twins at <strong>Williams International</strong>;
+        right now it's rotordynamics FEA for <strong>Purdue's Rocket Propulsion Lab</strong>.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#work" class="btn btn-primary">See the work</a>
+        <a href="#contact" class="btn btn-outline">Get in touch</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="stat-num" data-count="4.0">0</span><span class="stat-label">Major GPA, Purdue IE</span></div>
+        <div class="stat"><span class="stat-num" data-count="7000" data-suffix="+">0</span><span class="stat-label">Machine-hours freed at Williams Intl.</span></div>
+        <div class="stat"><span class="stat-num" data-count="1000" data-suffix="+">0</span><span class="stat-label">Labor-hours/yr saved, transfer cell</span></div>
+        <div class="stat"><span class="stat-num" data-count="1.14">0</span><span class="stat-label">Best val. Sharpe, deep-RL portfolio agent</span></div>
+      </div>
+    </div>
+    <a href="#work" class="scroll-cue" aria-label="Scroll to work"><span></span></a>
+  </section>
+
+  <!-- ================= WORK ================= -->
+  <section id="work" class="section">
+    <div class="container">
+      <p class="section-eyebrow reveal">Selected work</p>
+      <h2 class="section-title reveal">Four systems I built and proved out</h2>
+      <p class="section-lead reveal">
+        Each of these shipped a decision, not just a model. Drag any 3D view to orbit it.
+      </p>
+
+      <!-- ---------- CASE 1 — Williams International ---------- -->
+      <article class="case reveal" id="case-williams">
+        <header class="case-head">
+          <div>
+            <p class="case-kicker">01 · Manufacturing automation</p>
+            <h3>Digital twins of automated machining cells</h3>
+            <p class="case-org">Williams International · Automation Support Engineer (Intern) · Summer 2026</p>
+          </div>
+          <div class="case-badges">
+            <span class="badge badge-gold">7,000+ machine-hrs freed</span>
+            <span class="badge">Tecnomatix Plant Simulation 16.1</span>
+          </div>
+        </header>
+
+        <p class="case-lede">
+          I built discrete-event digital twins of R&amp;D and production work centers in
+          <strong>Siemens Tecnomatix Plant Simulation</strong>, authoring thousands of lines of
+          <strong>SimTalk</strong> to drive model logic, part routing, and robot motion. The models
+          answered questions the floor could not afford to answer by experiment: where the real
+          bottleneck sits, what a proposed cell actually buys you, and whether a capital
+          purchase pays for itself.
+        </p>
+
+        <div class="case-grid">
+          <div class="viz-3d">
+            <div class="v3d-frame">
+              <canvas data-scene="cell" aria-label="Interactive 3D model of an automated machining cell with stations, a transfer loop, and a robot"></canvas>
+              <span class="v3d-hint">drag to orbit</span>
+            </div>
+            <div class="v3d-bar">
+              <div class="v3d-modes"></div>
+              <span class="v3d-readout"></span>
+            </div>
+            <p class="v3d-cap">
+              Illustrative cell built for this site — a generic load → machine → wash →
+              inspect → grind loop with a central transfer robot. Williams' actual models
+              and data are proprietary and are not reproduced here.
+            </p>
+          </div>
+
+          <div class="case-body">
+            <div class="result-row">
+              <div class="result">
+                <span class="result-num">7,000+</span>
+                <span class="result-lab">machine-hours freed across a bank of 5-axis CNC cells</span>
+              </div>
+              <div class="result">
+                <span class="result-num">1,000+</span>
+                <span class="result-lab">labor-hours/yr saved by the roller transfer cell</span>
+              </div>
+              <div class="result">
+                <span class="result-num">±5%</span>
+                <span class="result-lab">model-to-actual agreement on the validation build</span>
+              </div>
+            </div>
+            <ul class="bullet-list">
+              <li>Modeled a bank of large <strong>5-axis CNC cells</strong>, diagnosing cycle-time and
+                first-piece-inspection bottlenecks and freeing up to <strong>7,000 machine-hours</strong>.</li>
+              <li>Simulated and optimized parameters for a <strong>dunnage-transfer cell</strong> supporting
+                roller-bearing insourcing — <strong>1,000+ labor-hours/year saved</strong> with higher
+                throughput capacity.</li>
+              <li>Proved out an <strong>automated storage &amp; retrieval system</strong> for raw stock,
+                writing the allocation logic that picks an open slot on load and walks the
+                inventory log on pull.</li>
+              <li>Validated each twin against real production data before any recommendation
+                went forward.</li>
+            </ul>
+            <div class="tag-row small">
+              <span class="tag">Plant Simulation 16.1</span><span class="tag">SimTalk</span>
+              <span class="tag">Discrete-event simulation</span><span class="tag">Bottleneck analysis</span>
+              <span class="tag">Throughput modeling</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="subcase">
+          <div class="viz-3d">
+            <div class="v3d-frame">
+              <canvas data-scene="asrs" aria-label="Interactive 3D model of an automated storage and retrieval system with a travelling shuttle"></canvas>
+              <span class="v3d-hint">drag to orbit</span>
+            </div>
+            <div class="v3d-bar">
+              <div class="v3d-modes"></div>
+              <span class="v3d-readout"></span>
+            </div>
+          </div>
+          <div>
+            <h4>ASRS — automated storage &amp; retrieval</h4>
+            <p>
+              The raw-stock ASRS model had to decide, every time a part arrived, which slot to
+              fill; and every time one was requested, where it lived. I wrote the SimTalk that
+              scans for the first open location on load and loops the inventory log on pull,
+              then ran the cell against projected demand to size the rack and check the shuttle
+              never became the constraint.
+            </p>
+            <div class="tag-row small">
+              <span class="tag">Slot allocation logic</span><span class="tag">Inventory log</span>
+              <span class="tag">Shuttle cycle time</span><span class="tag">Capacity sizing</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ---------- CASE 2 — PURPL rotordynamics ---------- -->
+      <article class="case reveal" id="case-purpl">
+        <header class="case-head">
+          <div>
+            <p class="case-kicker">02 · Rotordynamics &amp; FEA</p>
+            <h3>Critical-speed model for a 2,500 lbf turbojet</h3>
+            <p class="case-org">Purdue Rocket Propulsion Lab (PURPL) · Rotordynamics Engineer · Spring 2026 – present</p>
+          </div>
+          <div class="case-badges">
+            <span class="badge badge-gold">Twin-spool shaft</span>
+            <span class="badge">Timoshenko beam FEA</span>
+          </div>
+        </header>
+
+        <p class="case-lede">
+          A student-built turbojet fails badly if it runs near a bending critical speed. I model
+          the twin-spool shaft-and-bearing system in Python with
+          <a href="https://github.com/petrobras/ross" target="_blank" rel="noopener">ROSS</a>, using
+          <strong>Timoshenko beam elements</strong> to compute critical frequencies and mode shapes,
+          then work backwards to a bearing layout that keeps the operating range clear of them.
+        </p>
+
+        <div class="case-grid">
+          <div class="viz-3d">
+            <div class="v3d-frame">
+              <canvas data-scene="rotor" aria-label="Interactive 3D model of a stepped rotor shaft with two bearing supports, compressor and turbine wheels, showing bending mode shapes"></canvas>
+              <span class="v3d-hint">drag to orbit</span>
+            </div>
+            <div class="v3d-bar">
+              <div class="v3d-modes"></div>
+              <span class="v3d-readout"></span>
+            </div>
+            <p class="v3d-cap">
+              Stepped shaft with compressor and turbine wheels on two bearing stations.
+              Switch modes to animate the 1st and 2nd bending shapes — note the nodes
+              landing at the bearing supports.
+            </p>
+          </div>
+          <div class="case-body">
+            <ul class="bullet-list">
+              <li>Wrote <strong>Python FEA</strong> over the shaft's stepped geometry to extract
+                <strong>critical frequencies</strong> and run modal analysis.</li>
+              <li>Built the shaft in <strong>Siemens NX</strong> to derive section properties, masses,
+                and inertias feeding the beam model.</li>
+              <li>Validated a functional <strong>bearing layout</strong> — placement drives where the
+                nodes fall, and therefore how much margin the engine has at redline.</li>
+              <li>Iterating the model as the mechanical team revises shaft and disc geometry.</li>
+            </ul>
+            <div class="fig-pair">
+              <figure class="inline-figure">
+                <img src="assets/images/ross-rotordynamics-plot.png" alt="Multi-rotor shaft model visualization from the ROSS rotordynamics library documentation" loading="lazy">
+                <figcaption>Multi-rotor model output — ROSS documentation</figcaption>
+              </figure>
+              <figure class="inline-figure">
+                <img src="assets/images/turbojet-cutaway.jpg" alt="Cutaway of a turbojet engine showing rotor shaft and compressor stages" loading="lazy">
+                <figcaption>Turbojet cutaway — the rotating assembly being modeled</figcaption>
+              </figure>
+            </div>
+            <div class="tag-row small">
+              <span class="tag">Python</span><span class="tag">ROSS</span><span class="tag">FEA</span>
+              <span class="tag">Timoshenko beams</span><span class="tag">Modal analysis</span>
+              <span class="tag">Siemens NX</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ---------- CASE 3 — Quant ML ---------- -->
+      <article class="case reveal" id="case-ml">
+        <header class="case-head">
+          <div>
+            <p class="case-kicker">03 · Applied machine learning</p>
+            <h3>Two approaches to predicting equity markets</h3>
+            <p class="case-org">Independent research · 2025 – 2026</p>
+          </div>
+          <div class="case-badges">
+            <span class="badge badge-gold">83-stock RL portfolio</span>
+            <span class="badge">50-feature random forest</span>
+          </div>
+        </header>
+
+        <p class="case-lede">
+          Two systems, deliberately different. The first is a <strong>random-forest classifier</strong>
+          predicting next-day S&amp;P 500 direction from cross-market momentum. The second is a
+          <strong>deep reinforcement-learning portfolio agent</strong> — a residual CNN feature
+          extractor and a Markov regime model feeding a PPO policy that allocates across 83 stocks.
+        </p>
+
+        <!-- RF -->
+        <div class="model-block">
+          <div class="model-head">
+            <h4>A · Random forest — next-day direction</h4>
+            <p>
+              Five markets (S&amp;P 500, DAX, FTSE, Hang Seng, AAPL) become
+              <strong>50 engineered predictors</strong>: close-to-moving-average ratios and
+              up-day trend counts at 2, 5, 60, 250 and 1000-day horizons. Evaluated by
+              <strong>walk-forward backtest</strong> — retrain every 250 trading days, predict the
+              next 250, never look forward.
+            </p>
+          </div>
+
+          <div class="chart-pair">
+            <figure class="chart-card">
+              <figcaption>
+                <span class="chart-title">Evaluation window — S&amp;P 500, $1,000 base</span>
+                <span class="chart-sub">Log scale · tick marks show the 32 walk-forward retrain points</span>
+              </figcaption>
+              <div class="chart-host" id="chartGrowth"></div>
+              <div class="chart-foot">
+                <span><b id="mWindow">—</b> evaluation window</span>
+                <span><b id="mFolds">—</b> retrains</span>
+                <span><b id="mDD">—</b> benchmark max drawdown</span>
+              </div>
+            </figure>
+
+            <figure class="chart-card">
+              <figcaption>
+                <span class="chart-title">What the forest actually keys on</span>
+                <span class="chart-sub">Top 10 of 50 predictors, by split importance</span>
+              </figcaption>
+              <div class="chart-host" id="chartImportance"></div>
+              <p class="chart-note">
+                Short-horizon <b>DAX</b> momentum dominates — Europe closes before the US
+                session opens, so it carries same-day information the S&amp;P hasn't priced yet.
+              </p>
+            </figure>
+          </div>
+        </div>
+
+        <!-- DRL -->
+        <div class="model-block">
+          <div class="model-head">
+            <h4>B · Deep RL — portfolio allocation across 83 stocks</h4>
+            <p>
+              A residual CNN reads a 30-day × 16-feature window per stock; a 9-state Markov chain
+              (volatility × trend) tags the market regime; a <strong>PPO</strong> actor-critic with a
+              Dirichlet policy outputs portfolio weights under transaction costs.
+            </p>
+          </div>
+          <div class="metric-grid">
+            <div class="metric"><span class="metric-num">1.14</span><span class="metric-lab">Best validation Sharpe</span></div>
+            <div class="metric"><span class="metric-num">83</span><span class="metric-lab">Stocks allocated across</span></div>
+            <div class="metric"><span class="metric-num">250k</span><span class="metric-lab">Rows of OHLCV, 2012–2023</span></div>
+            <div class="metric"><span class="metric-num">94.6k</span><span class="metric-lab">PPO training steps</span></div>
+            <div class="metric"><span class="metric-num">16</span><span class="metric-lab">Features/stock — MACD, RSI-30, CCI-30, DX-30, Bollinger, VIX, turbulence</span></div>
+            <div class="metric"><span class="metric-num">156</span><span class="metric-lab">Dim. state — 64 CNN + 9 regime + 83 weights</span></div>
+          </div>
+          <div class="pipeline">
+            <div class="pipe-step"><b>OHLCV + VIX</b><span>99 tickers → 83 after quality screen</span></div>
+            <div class="pipe-arrow" aria-hidden="true"></div>
+            <div class="pipe-step"><b>Feature build</b><span>16 indicators + Mahalanobis turbulence</span></div>
+            <div class="pipe-arrow" aria-hidden="true"></div>
+            <div class="pipe-step"><b>Residual CNN</b><span>30×16 window → 64-d embedding</span></div>
+            <div class="pipe-arrow" aria-hidden="true"></div>
+            <div class="pipe-step"><b>Markov regime</b><span>3 vol × 3 trend states</span></div>
+            <div class="pipe-arrow" aria-hidden="true"></div>
+            <div class="pipe-step"><b>PPO agent</b><span>Dirichlet policy → 83 weights</span></div>
+          </div>
+          <div class="tag-row small">
+            <span class="tag">PyTorch</span><span class="tag">PPO / actor-critic</span>
+            <span class="tag">Residual CNN</span><span class="tag">Markov chain</span>
+            <span class="tag">Gymnasium env</span><span class="tag">scikit-learn</span>
+            <span class="tag">GAE</span><span class="tag">yfinance</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- ---------- CASE 4 — Autonomous systems ---------- -->
+      <article class="case reveal" id="case-uas">
+        <header class="case-head">
+          <div>
+            <p class="case-kicker">04 · Autonomous systems</p>
+            <h3>Computer vision on aircraft that fly themselves</h3>
+            <p class="case-org">Purdue VIP · National Defense Society &amp; Subaru · 2025 – present</p>
+          </div>
+          <div class="case-badges">
+            <span class="badge badge-gold">California UAS Competition</span>
+            <span class="badge">Onboard CV</span>
+          </div>
+        </header>
+
+        <div class="case-grid">
+          <div class="viz-3d">
+            <div class="v3d-frame">
+              <canvas data-scene="vtol" aria-label="Interactive 3D model of a fixed-wing VTOL drone with four lift rotors and a pusher propeller"></canvas>
+              <span class="v3d-hint">drag to orbit</span>
+            </div>
+            <div class="v3d-bar">
+              <div class="v3d-modes"></div>
+              <span class="v3d-readout"></span>
+            </div>
+            <p class="v3d-cap">
+              Fixed-wing VTOL configuration — four lift rotors for hover, pusher prop for
+              cruise. Toggle the flight mode.
+            </p>
+          </div>
+          <div class="case-body">
+            <div class="split-proj">
+              <h4>Autonomous VTOL — National Defense Society</h4>
+              <p>
+                Building an autonomous VTOL for the California UAS Competition: onboard computer
+                vision for target identification, autonomous waypoint navigation, target
+                geolocation, and precision payload delivery.
+              </p>
+              <div class="tag-row small">
+                <span class="tag">Computer vision</span><span class="tag">Waypoint autonomy</span>
+                <span class="tag">Geolocation</span><span class="tag">VTOL</span>
+              </div>
+            </div>
+            <div class="split-proj">
+              <h4>Warehouse inventory drones — Subaru</h4>
+              <p>
+                Designed and coded a computer-vision drone system that reads shipping-container
+                QR codes to automate inventory tracking across a Subaru warehouse — replacing a
+                manual walk-and-scan process.
+              </p>
+              <div class="tag-row small">
+                <span class="tag">QR / barcode detection</span><span class="tag">Drone automation</span>
+                <span class="tag">Inventory systems</span>
+              </div>
+            </div>
+            <div class="fig-pair">
+              <figure class="inline-figure">
+                <img src="assets/images/drone-vtol-uav.jpg" alt="Fixed-wing VTOL surveillance drone in flight" loading="lazy">
+                <figcaption>Fixed-wing VTOL platform</figcaption>
+              </figure>
+              <figure class="inline-figure">
+                <img src="assets/images/subaru-factory.jpg" alt="Subaru manufacturing plant exterior" loading="lazy">
+                <figcaption>Subaru facility — warehouse inventory pilot</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience" class="section alt">
+    <div class="container">
+      <p class="section-eyebrow reveal">Track record</p>
+      <h2 class="section-title reveal">Experience</h2>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="card">
+            <div class="card-head">
+              <h3>Automation Support Engineer <span class="dim">(Intern)</span></h3>
+              <span class="badge badge-gold">Summer 2026</span>
+            </div>
+            <p class="card-sub">Williams International · Pontiac, MI</p>
+            <ul class="bullet-list">
+              <li>Built discrete-event digital twins in Siemens Tecnomatix Plant Simulation for R&amp;D
+                and existing automated work centers, authoring thousands of lines of SimTalk to drive
+                model logic and robot motion.</li>
+              <li>Modeled a bank of large 5-axis CNC cells, <strong>freeing up to 7,000 machine-hours</strong>
+                and diagnosing cycle-time and first-piece-inspection bottlenecks.</li>
+              <li>Simulated, proved out, and optimized a dunnage-transfer cell for roller-bearing
+                insourcing — <strong>saving 1,000+ labor hours/year</strong> — plus an automated storage
+                &amp; retrieval system for raw stock.</li>
+            </ul>
+            <p class="case-link"><a href="#case-williams">Read the case study ↑</a></p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="card">
+            <div class="card-head">
+              <h3>Rotordynamics Engineer</h3>
+              <span class="badge badge-gold">Spring 2026 – Present</span>
+            </div>
+            <p class="card-sub">Purdue Rocket Propulsion Lab · West Lafayette, IN</p>
+            <ul class="bullet-list">
+              <li>Model the twin-spool shaft-and-bearing system of a student-built 2,500 lbf turbojet
+                using ROSS and Timoshenko beam theory.</li>
+              <li>Wrote Python FEA to compute critical frequencies and run modal analysis; modeled
+                shaft geometry in Siemens NX to derive FEA parameters.</li>
+            </ul>
+            <p class="case-link"><a href="#case-purpl">Read the case study ↑</a></p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="card">
+            <div class="card-head">
+              <h3>Vertically Integrated Projects <span class="dim">(Autonomous systems)</span></h3>
+              <span class="badge">2025 – Present</span>
+            </div>
+            <p class="card-sub">Purdue VIP · National Defense Society &amp; Subaru</p>
+            <ul class="bullet-list">
+              <li>Developing an autonomous VTOL drone for the California UAS Competition — onboard CV,
+                waypoint navigation, target geolocation, precision payload delivery.</li>
+              <li>Designed and coded a CV drone system reading shipping-container QR codes to automate
+                Subaru warehouse inventory tracking.</li>
+            </ul>
+            <p class="case-link"><a href="#case-uas">Read the case study ↑</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education" class="section">
+    <div class="container">
+      <p class="section-eyebrow reveal">Academics</p>
+      <h2 class="section-title reveal">Education</h2>
+
+      <div class="card edu-card reveal">
+        <div class="edu-banner">
+          <img src="assets/images/purdue-engineering-hall.jpg" alt="Neil Armstrong Hall of Engineering, Purdue University" loading="lazy">
+        </div>
+        <div class="edu-head">
+          <div>
+            <h3>Purdue University</h3>
+            <p class="edu-sub">B.S. Industrial Engineering · West Lafayette, IN</p>
+          </div>
+          <div class="edu-meta">
+            <span class="badge badge-gold">GPA 4.0 / 4.0</span>
+            <span class="badge">Expected May 2028</span>
+          </div>
+        </div>
+        <p class="edu-label">Relevant coursework</p>
+        <div class="tag-row">
+          <span class="tag">Optimization</span><span class="tag">Stochastic Optimization</span>
+          <span class="tag">Probability I &amp; II</span><span class="tag">Computing in IE</span>
+          <span class="tag">Calculus I–III</span><span class="tag">Linear Algebra</span>
+          <span class="tag">Differential Equations</span><span class="tag">Statics</span>
+          <span class="tag">Materials Science</span><span class="tag">Thermodynamics</span>
+          <span class="tag">Physics I &amp; II</span>
+        </div>
+      </div>
+
+      <div class="card edu-card minor reveal">
+        <div class="edu-head">
+          <div>
+            <h3>Seaholm High School</h3>
+            <p class="edu-sub">Birmingham, MI</p>
+          </div>
+          <div class="edu-meta"><span class="badge">2020 – 2024</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STUDY ABROAD ================= -->
+  <section id="abroad" class="section alt">
+    <div class="container">
+      <p class="section-eyebrow reveal">Global perspective</p>
+      <h2 class="section-title reveal">Semiconductors in Korea</h2>
+      <p class="section-lead reveal">Purdue study-abroad program · 2025</p>
+
+      <div class="abroad-layout">
+        <div class="abroad-text reveal">
+          <p>
+            Studied semiconductor fabrication through fab tours and research visits across South
+            Korea, analyzing process optimization from both an industrial-engineering and a
+            device-physics perspective.
+          </p>
+          <div class="chip-cluster">
+            <span class="chip">Samsung — fab tour</span>
+            <span class="chip">SK Hynix — fab tour</span>
+            <span class="chip">Seoul National University</span>
+            <span class="chip">Yonsei University</span>
+            <span class="chip">Sungkyunkwan University</span>
+            <span class="chip">Pusan National University</span>
+          </div>
+        </div>
+        <div class="abroad-media reveal">
+          <img class="abroad-img-main" src="assets/images/semiconductor-fab.jpg" alt="Semiconductor cleanroom and photolithography lab" loading="lazy">
+          <img class="abroad-img-sub" src="assets/images/snu-main-gate.jpg" alt="Seoul National University main gate" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="section">
+    <div class="container">
+      <p class="section-eyebrow reveal">Toolbox</p>
+      <h2 class="section-title reveal">Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h3>Simulation &amp; analysis</h3>
+          <div class="tag-row"><span class="tag">Tecnomatix Plant Simulation</span><span class="tag">SimTalk</span><span class="tag">Discrete-event simulation</span><span class="tag">ROSS rotordynamics</span><span class="tag">FEA</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Machine learning / AI</h3>
+          <div class="tag-row"><span class="tag">PyTorch</span><span class="tag">scikit-learn</span><span class="tag">Keras</span><span class="tag">Deep RL / PPO</span><span class="tag">Random forests</span><span class="tag">Markov models</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Programming &amp; data</h3>
+          <div class="tag-row"><span class="tag">Python</span><span class="tag">C</span><span class="tag">SQL</span><span class="tag">pandas / NumPy</span><span class="tag">Power BI</span><span class="tag">Excel</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>CAD / CAM / CAE &amp; PLM</h3>
+          <div class="tag-row"><span class="tag">Siemens NX</span><span class="tag">Teamcenter</span><span class="tag">Fusion 360</span><span class="tag">AutoCAD</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Process improvement</h3>
+          <div class="tag-row"><span class="tag">Cycle-time analysis</span><span class="tag">Throughput &amp; bottleneck analysis</span><span class="tag">Linear optimization</span><span class="tag">Stochastic optimization</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Languages</h3>
+          <div class="tag-row"><span class="tag">English (native)</span><span class="tag">Chinese</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section contact-section alt">
+    <div class="container">
+      <p class="section-eyebrow reveal">Recruiting 2026–27</p>
+      <h2 class="section-title reveal">Let's talk</h2>
+      <p class="section-lead reveal">
+        I'm looking for internship and co-op roles in industrial engineering, manufacturing
+        automation, and applied ML/simulation. Reach out — I'll respond quickly.
+      </p>
+      <div class="contact-grid reveal">
+        <a class="contact-card" href="mailto:evans568@purdue.edu">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">evans568@purdue.edu</span>
+        </a>
+        <a class="contact-card" href="mailto:evans568@purdue.edu?subject=Internship%20opportunity">
+          <span class="contact-label">Available</span>
+          <span class="contact-value">Summer 2027 · Intern / Co-op</span>
+        </a>
+        <a class="contact-card" href="assets/Grant_Evans_Resume.docx" download>
+          <span class="contact-label">Résumé</span>
+          <span class="contact-value">Download .docx ↓</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 Grant Evans · Built for the 2026–27 recruiting season · <a href="assets/images/CREDITS.md" class="footer-link">Photo credits</a></p>
+    <a href="#top" class="back-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="assets/data/sp-model.js"></script>
+<script src="assets/js/charts.js"></script>
+<script src="assets/js/scene3d.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
