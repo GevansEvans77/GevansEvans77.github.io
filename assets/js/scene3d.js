@@ -334,7 +334,13 @@
     const scene = SCENES[name];
     if (!scene) return;
     const ctx = canvas.getContext('2d');
-    const st = { yaw: -0.62, pitch: 0.36, run: true, mode: 0, spin: true, drag: null, auto: true };
+    // Default framing: three-quarter turn, looking DOWN at 45 degrees.
+    // Pitch sign matters — the transform sends a vertex at +y to z2 = y*sin(pitch),
+    // so a NEGATIVE pitch pulls the top of the model toward the camera (bird's eye)
+    // while a positive one pushes it away (worm's eye). Scenes may override via
+    // `view`, e.g. a long horizontal rotor reads better from a shallower angle.
+    const V0 = Object.assign({ yaw: -0.62, pitch: -Math.PI / 4 }, scene.view || {});
+    const st = { yaw: V0.yaw, pitch: V0.pitch, run: true, mode: 0, spin: true, drag: null, auto: true };
     let W = 0, H = 0, dpr = 1, t0 = performance.now();
 
     function resize() {
@@ -443,9 +449,11 @@
         bar.appendChild(b);
       });
       const r = document.createElement('button');
-      r.type = 'button'; r.textContent = '⟳'; r.title = 'Resume auto-rotate';
+      r.type = 'button'; r.textContent = '⟳'; r.title = 'Reset view';
       r.className = 'v3d-btn v3d-reset';
-      r.addEventListener('click', () => { st.auto = true; });
+      r.addEventListener('click', () => {
+        st.yaw = V0.yaw; st.pitch = V0.pitch; st.auto = true;
+      });
       bar.appendChild(r);
     }
 
